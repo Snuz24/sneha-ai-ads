@@ -6,7 +6,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: `${STUDIO_NAME} — AI-Powered Ads for Brands`,
   description:
-    "A creative studio making story-led brand films, product ads, creator-style UGC and VFX videos for brands of every kind — beauty, fashion, food, jewellery, tech and more.",
+    "Freelance AI ad creator making story-led brand films, product ads, creator-style UGC and VFX videos for brands of every kind — beauty, fashion, food, jewellery, tech and more.",
   openGraph: {
     title: `${STUDIO_NAME} — AI-Powered Ads for Brands`,
     description:

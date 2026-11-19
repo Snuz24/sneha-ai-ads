@@ -1,8 +1,7 @@
-// Single source of truth for the studio's name.
-// TODO: replace "AI Ad Studio" with the real studio name once decided —
-// changing it here updates the navbar, hero, about, footer, and metadata.
-export const STUDIO_NAME = "AI Ad Studio";
+// Single source of truth for the site's name/identity.
+// Currently a personal freelance brand. If this becomes a named studio later,
+// update these values and the voice in the components ("I" -> "we").
+export const STUDIO_NAME = "Sneha J";
 
-// The person leading the studio.
 export const FOUNDER_NAME = "Sneha J";
-export const FOUNDER_ROLE = "Founder & Creative Director";
+export const FOUNDER_ROLE = "Freelance AI Ad Creator";

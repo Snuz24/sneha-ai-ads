@@ -101,7 +101,7 @@ export default function About() {
             transition={{ duration: 0.65, delay: 0.18, ease: [0.22, 1, 0.36, 1] }}
             className="pt-2"
           >
-            <p className="section-label mb-5">About the Studio</p>
+            <p className="section-label mb-5">About</p>
 
             <h2 className="text-[1.9rem] sm:text-[2.4rem] font-bold tracking-tightest text-gradient-warm leading-[1.15] mb-8">
               &ldquo;AI is my camera. The story is still mine.&rdquo;
@@ -109,7 +109,7 @@ export default function About() {
 
             <div className="space-y-5 text-[15.5px] leading-[1.8] text-text-secondary">
               <p>
-                Hi, I'm Sneha — I founded and run a small studio that makes AI-powered ads for brands. I've been editing videos and making content for <strong className="text-text-primary font-semibold">six years</strong>, and these days we use AI to make the kind of ads that used to need a full shoot — models, sets, festive lighting and all — and bring them within reach of brands that could never book that kind of production.
+                Hi, I'm Sneha — a freelance AI ad creator making AI-powered ads for brands. I've been editing videos and making content for <strong className="text-text-primary font-semibold">six years</strong>, and these days I use AI to make the kind of ads that used to need a full shoot — models, sets, festive lighting and all — and bring them within reach of brands that could never book that kind of production.
               </p>
               <p>
                 But the tools are just the camera. The part that actually matters — the hook, the emotion, the little human moment that makes someone stop scrolling — that's still the craft I've spent years on. AI lets me move faster and go bigger; it doesn't write the story for me.

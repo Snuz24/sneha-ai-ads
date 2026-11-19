@@ -2,7 +2,7 @@
 
 import { motion, useMotionValue, useMotionTemplate } from "framer-motion";
 import Sparkles from "./Sparkles";
-import { STUDIO_NAME, FOUNDER_NAME, FOUNDER_ROLE } from "@/lib/brand";
+import { FOUNDER_NAME, FOUNDER_ROLE } from "@/lib/brand";
 
 const serviceChips = [
   "Brand films",
@@ -97,7 +97,7 @@ export default function Hero() {
             className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent-light border border-accent-mid/50 text-[12px] font-semibold text-accent mb-8"
           >
             <span className="w-1.5 h-1.5 rounded-full bg-accent" />
-AI Ad Studio · Available for Projects
+Freelance AI Ad Creator · Available for Projects
           </motion.div>
 
           {/* Headline — masked word-by-word reveal */}
@@ -131,7 +131,7 @@ AI Ad Studio · Available for Projects
             transition={{ duration: 0.6, delay: 0.34, ease: [0.22, 1, 0.36, 1] }}
             className="text-[16px] sm:text-[17.5px] leading-relaxed text-text-secondary mb-7 max-w-xl"
           >
-We're a studio-led team making AI ads for brands of every kind — from beauty, fashion and food to tech, lifestyle and services. Story-led brand films, product ads, creator-style UGC and VFX videos, each one scripted, directed, and crafted end to end.
+I'm a freelance AI ad creator for brands of every kind — from beauty, fashion and food to tech, lifestyle and services. I make story-led brand films, product ads, creator-style UGC and VFX videos, each one scripted, directed, and hand-edited by me.
           </motion.p>
 
           {/* Service chips */}
@@ -172,7 +172,7 @@ We're a studio-led team making AI ads for brands of every kind — from beauty, 
               href="#contact"
               className="inline-flex items-center gap-2 px-6 py-3.5 text-[14.5px] font-semibold rounded-xl border border-border-md text-accent hover:bg-accent-light hover:border-accent/50 transition-all"
             >
-              Email Us
+              Email Me
             </a>
           </motion.div>
 
@@ -228,8 +228,8 @@ We're a studio-led team making AI ads for brands of every kind — from beauty, 
             </div>
             {/* Nameplate */}
             <div className="absolute bottom-5 left-5 right-5 glass-warm rounded-xl px-4 py-3" style={{ boxShadow: "0 2px 12px rgba(28,28,46,0.10)" }}>
-              <p className="text-[13px] font-semibold text-text-primary">{STUDIO_NAME}</p>
-              <p className="text-[11.5px] text-text-secondary mt-0.5">Led by {FOUNDER_NAME} · {FOUNDER_ROLE}</p>
+              <p className="text-[13px] font-semibold text-text-primary">{FOUNDER_NAME}</p>
+              <p className="text-[11.5px] text-text-secondary mt-0.5">{FOUNDER_ROLE}</p>
             </div>
           </div>
         </motion.div>
