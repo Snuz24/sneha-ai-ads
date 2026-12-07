@@ -5,7 +5,7 @@ import { motion, useInView } from "framer-motion";
 import clsx from "clsx";
 import TiltCard from "./TiltCard";
 
-const filters = ["All", "Jewellery", "Fashion", "Food", "Beauty"];
+const filters = ["All", "Jewellery", "Fashion", "Food", "Beauty", "Products"];
 
 type Ad = {
   id: number;
@@ -96,6 +96,17 @@ const ads: Ad[] = [
     duration: "0:30",
     description: "A luxury jewellery film: elegant close-ups, warm golden light, and a refined model moment that lets every piece shine.",
     video: "/media/jewellery-2.mp4",
+  },
+  {
+    id: 8,
+    title: "CGI for brand",
+    niche: "Products",
+    filter: "Products",
+    kind: "Product ad",
+    brandLine: "Print ATM machine · Product ad",
+    duration: "0:20",
+    description: "A CGI product ad bringing a print ATM machine to life — photoreal rendering, dynamic reveals, and bold brand moments built to grab attention in the feed.",
+    video: "/media/ad-8.mp4",
   },
 ];
 
