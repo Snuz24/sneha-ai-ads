@@ -87,17 +87,6 @@ const ads: Ad[] = [
     video: "/media/chocolate-new.mp4",
   },
   {
-    id: 7,
-    title: "Timeless in gold",
-    niche: "Jewellery",
-    filter: "Jewellery",
-    kind: "Product film",
-    brandLine: "Gold jewellery brand · Product film",
-    duration: "0:30",
-    description: "A luxury jewellery film: elegant close-ups, warm golden light, and a refined model moment that lets every piece shine.",
-    video: "/media/jewellery-2.mp4",
-  },
-  {
     id: 8,
     title: "CGI for brand",
     niche: "Products",
