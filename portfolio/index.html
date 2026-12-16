@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sneha J — Ad Creator</title>
+<meta name="claude:search" content="A premium, editorial portfolio and resume site for Sneha J, an AI video and ad creator. A deep navy-blue reading surface alternates with vivid orange panels carrying a subtle animated gold-glitter shimmer, set in high-contrast Fraunces display type with light text. Visitors watch auto-playing brand ad films, read her craft and experience, and contact her for roles. Feels like a refined, dark creative-studio showcase." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+<style>
+  /* Premium editorial: deep navy reading surface + vivid orange glitter panels. Fraunces display over DM Sans, light text. Glitter is the single bold move, dimmed behind text. */
+  :root{
+    --bg:#1E3C6B; --surface:#284a80;
+    --ink:#F4EFE5; --ink-2:#AEB8D1; --ink-3:#7E89A6;
+    --accent:#FF6A1A; --accent-deep:#E8470B;
+    --o1:#FA5F13; --o2:#D83C0A; /* orange panel gradient */
+    --cream:#FFF6EC; --navy-text:#0C1E44;
+    --line:rgba(255,255,255,.14);
+    --radius:14px; --maxw:1180px;
+    color-scheme:dark;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;}
+  body{background:var(--bg);color:var(--ink);font-family:"DM Sans",system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+  h1,h2,h3{font-family:"Fraunces","DM Sans",serif;font-weight:500;line-height:1.04;margin:0;letter-spacing:-.015em;text-wrap:balance;}
+  a{color:inherit;text-decoration:none;}
+  img,video{max-width:100%;display:block;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;}
+  .label{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-2);}
+
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:15px;letter-spacing:.01em;transition:transform .25s cubic-bezier(.2,.8,.2,1),background .25s,color .25s;cursor:pointer;border:1px solid transparent;}
+  .btn-primary{background:var(--accent);color:#fff;}
+  .btn-primary:hover{transform:translateY(-2px);background:var(--accent-deep);}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line);}
+  .btn-ghost:hover{border-color:var(--ink);transform:translateY(-2px);}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:50;background:rgba(30,60,107,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:70px;}
+  .brand{font-family:"Fraunces";font-weight:500;font-size:22px;letter-spacing:-.02em;}
+  .brand em{font-style:italic;color:var(--accent);}
+  .nav-links{display:flex;gap:34px;align-items:center;}
+  .nav-links a{font-size:14px;color:var(--ink-2);transition:color .2s;}
+  .nav-links a:hover{color:var(--ink);}
+  .nav-links a.nav-cta{color:var(--ink);font-weight:600;border-bottom:1px solid var(--accent);padding-bottom:2px;}
+  @media(max-width:720px){.nav-links a:not(.nav-cta){display:none;}}
+
+  /* orange glitter panel base */
+  .glitter{position:absolute;inset:0;z-index:0;pointer-events:none;}
+  .glitter canvas{width:100%;height:100%;display:block;}
+  .orange{background:linear-gradient(158deg,var(--o1),var(--o2));position:relative;overflow:hidden;}
+  .scrim{position:absolute;inset:0;z-index:1;pointer-events:none;}
+
+  /* HERO */
+  header{padding:46px 0 70px;}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:stretch;}
+  .hero-copy{display:flex;flex-direction:column;justify-content:center;padding:14px 0;}
+  h1.title{font-size:clamp(46px,7vw,88px);font-weight:400;margin:22px 0 0;letter-spacing:-.025em;}
+  h1.title em{font-style:italic;color:var(--accent);font-weight:500;}
+  .lede{font-size:clamp(17px,1.5vw,20px);color:var(--ink-2);max-width:40ch;margin:26px 0 0;line-height:1.6;}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px;}
+  .hero-meta{display:flex;gap:40px;margin-top:46px;padding-top:26px;border-top:1px solid var(--line);flex-wrap:wrap;}
+  .mv{font-family:"Fraunces";font-weight:500;font-size:30px;font-variant-numeric:tabular-nums;color:var(--ink);}
+  .ml{font-size:12.5px;color:var(--ink-2);letter-spacing:.04em;margin-top:2px;}
+
+  .panel{border-radius:22px;min-height:520px;display:flex;align-items:center;justify-content:center;padding:34px;}
+  .reel{position:relative;z-index:2;width:270px;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 30px 70px rgba(5,14,38,.6),0 0 0 1px rgba(255,255,255,.14);}
+  .reel video{width:100%;height:100%;object-fit:cover;}
+  .reel .tag{position:absolute;top:12px;left:12px;z-index:3;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:rgba(60,20,0,.42);backdrop-filter:blur(6px);padding:6px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.2);}
+
+  /* TICKER */
+  .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:15px 0;}
+  .ticker .track{display:inline-block;animation:scroll 40s linear infinite;}
+  .ticker span{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2);margin:0 20px;}
+  .ticker span.d{color:var(--accent);}
+  @keyframes scroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+  @media(prefers-reduced-motion:reduce){.ticker .track{animation:none;}}
+
+  section{padding:96px 0;}
+  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:52px;flex-wrap:wrap;}
+  .sec-head h2{font-size:clamp(30px,4.2vw,50px);font-weight:400;max-width:16ch;}
+  .sec-head p{color:var(--ink-2);max-width:34ch;font-size:16px;}
+
+  /* WORK */
+  .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 26px;}
+  .ad{position:relative;}
+  .ad .vwrap{position:relative;aspect-ratio:9/16;background:var(--surface);border-radius:var(--radius);overflow:hidden;cursor:pointer;}
+  .ad video{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1);}
+  .ad:hover video{transform:scale(1.04);}
+  .ad .num{position:absolute;top:12px;left:14px;z-index:2;font-family:"Fraunces";font-size:15px;color:rgba(255,255,255,.92);font-variant-numeric:tabular-nums;}
+  .ad .cat{position:absolute;top:13px;right:14px;z-index:2;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:rgba(10,20,44,.5);backdrop-filter:blur(6px);padding:5px 10px;border-radius:999px;}
+  .ad .sound{position:absolute;bottom:13px;right:13px;z-index:2;background:rgba(10,20,44,.55);color:#fff;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 13px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;backdrop-filter:blur(6px);transition:background .2s;}
+  .ad .sound:hover{background:var(--accent);border-color:var(--accent);}
+  .ad .body{padding:16px 2px 0;border-top:1px solid var(--line);margin-top:16px;display:flex;justify-content:space-between;gap:14px;align-items:baseline;}
+  .ad h3{font-size:21px;font-weight:500;color:var(--ink);}
+  .ad .meta{font-size:12px;color:var(--ink-2);letter-spacing:.04em;white-space:nowrap;}
+  .ad .desc{font-size:14px;color:var(--ink-2);margin:10px 2px 0;line-height:1.55;}
+  @media(max-width:900px){.work-grid{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:560px){.work-grid{grid-template-columns:1fr;}}
+
+  /* ABOUT — orange glitter */
+  .about{border-radius:26px;padding:72px 56px;color:#fff;}
+  .about .scrim{background:linear-gradient(158deg,rgba(90,28,0,.30),rgba(120,40,0,.14));}
+  .about-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:start;}
+  .about .label{color:#ffe4c2;}
+  .about h2{color:#fff;font-size:clamp(28px,4vw,44px);font-weight:400;text-shadow:0 1px 10px rgba(80,24,0,.35);}
+  .about h2 em{font-style:italic;color:#ffe3bf;}
+  .about p{color:rgba(255,255,255,.94);margin-top:20px;font-size:16.5px;max-width:46ch;text-shadow:0 1px 8px rgba(80,24,0,.3);}
+  .skills{display:flex;flex-wrap:wrap;gap:9px;}
+  .skill{font-size:13px;color:#fff;border:1px solid rgba(255,255,255,.4);padding:8px 14px;border-radius:999px;background:rgba(120,40,0,.14);}
+  @media(max-width:760px){.about{padding:48px 28px;}.about-grid{grid-template-columns:1fr;gap:30px;}}
+
+  /* EXPERIENCE */
+  .exp-list{border-top:1px solid var(--line);}
+  .exp-row{display:grid;grid-template-columns:140px 1fr;gap:30px;padding:28px 0;border-bottom:1px solid var(--line);align-items:baseline;transition:padding-left .3s;}
+  .exp-row:hover{padding-left:10px;}
+  .exp-row .yr{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .exp-row h3{font-size:23px;font-weight:500;color:var(--ink);}
+  .exp-row p{color:var(--ink-2);font-size:15px;margin:8px 0 0;max-width:60ch;}
+  @media(max-width:600px){.exp-row{grid-template-columns:1fr;gap:6px;}}
+
+  /* CONTACT — orange glitter */
+  .contact{border-radius:26px;margin:0 28px;color:#fff;text-align:center;}
+  .contact .scrim{background:radial-gradient(58% 58% at 50% 46%,rgba(90,28,0,.42),rgba(120,40,0,.08) 72%);}
+  .contact .inner{position:relative;z-index:2;padding:104px 24px;}
+  .contact .label{color:#ffe4c2;}
+  .contact h2{color:#fff;font-size:clamp(34px,5.5vw,62px);font-weight:400;margin-top:16px;text-shadow:0 2px 16px rgba(80,24,0,.4);}
+  .contact h2 em{font-style:italic;color:#ffe3bf;}
+  .contact p{color:rgba(255,255,255,.95);max-width:46ch;margin:20px auto 0;text-shadow:0 1px 10px rgba(80,24,0,.35);}
+  .contact .hero-cta{justify-content:center;margin-top:34px;}
+  .contact .btn-primary{background:var(--cream);color:var(--navy-text);}
+  .contact .btn-primary:hover{background:#fff;color:var(--navy-text);}
+  .contact .btn-ghost{color:#fff;border-color:rgba(255,255,255,.45);}
+  .contact .btn-ghost:hover{border-color:#fff;}
+  .mailnote{font-size:13.5px;color:rgba(255,255,255,.88);margin-top:22px;letter-spacing:.02em;}
+  .mailnote strong{color:#fff;font-weight:600;}
+
+  footer{padding:46px 0 56px;}
+  .foot-in{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:30px;}
+  .foot-in .brand{font-size:19px;}
+  .foot-links{display:flex;gap:26px;font-size:14px;color:var(--ink-2);}
+  .foot-links a:hover{color:var(--ink);}
+
+  @media(max-width:860px){
+    .hero-grid{grid-template-columns:1fr;gap:34px;}
+    .panel{min-height:440px;}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <div class="brand">Sneha&nbsp;<em>J</em></div>
+    <div class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="label">AI Video &amp; Ad Creator</span>
+      <h1 class="title">Brand films that stop the scroll — and <em>move product.</em></h1>
+      <p class="lede">I concept, script, direct and edit AI-powered ads end to end. Campaign quality, without the campaign timeline.</p>
+      <div class="hero-cta">
+        <a href="#work" class="btn btn-primary">View the work</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+      <div class="hero-meta">
+        <div><div class="mv">6+</div><div class="ml">Years editing</div></div>
+        <div><div class="mv">7</div><div class="ml">Brand films</div></div>
+        <div><div class="mv">A—Z</div><div class="ml">Full pipeline</div></div>
+      </div>
+    </div>
+    <div class="panel orange">
+      <div class="glitter" data-glitter="hero"></div>
+      <div class="reel">
+        <span class="tag">Showreel</span>
+        <video src="media/reel.mp4" autoplay muted loop playsinline preload="auto"></video>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true">
+  <div class="track">
+    <span>Jewellery</span><span class="d">/</span><span>Fashion</span><span class="d">/</span><span>Beauty</span><span class="d">/</span><span>Food</span><span class="d">/</span><span>Festive Campaigns</span><span class="d">/</span><span>Product Films</span><span class="d">/</span><span>UGC</span><span class="d">/</span><span>VFX</span><span class="d">/</span>
+    <span>Jewellery</span><span class="d">/</span><span>Fashion</span><span class="d">/</span><span>Beauty</span><span class="d">/</span><span>Food</span><span class="d">/</span><span>Festive Campaigns</span><span class="d">/</span><span>Product Films</span><span class="d">/</span><span>UGC</span><span class="d">/</span><span>VFX</span><span class="d">/</span>
+  </div>
+</div>
+
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Selected work</h2>
+      <p>Playing on loop. Tap any film for sound — each shows a different part of the craft.</p>
+    </div>
+    <div class="work-grid">
+
+      <div class="ad">
+        <div class="vwrap"><span class="num">01</span><span class="cat">Jewellery</span><video src="media/jewellery.mp4" muted loop playsinline preload="metadata"></video><button class="sound">Sound</button></div>
+        <div class="body"><h3>Wait. I forgot.</h3><span class="meta">Concept ad</span></div>
+        <p class="desc">POV festive story built on a strong hook and a satisfying reveal. Scriptwriting, pacing and UGC-style direction.</p>
+      </div>
+
+      <div class="ad">
+        <div class="vwrap"><span class="num">02</span><span class="cat">Fashion</span><video src="media/fashion.mp4" muted loop playsinline preload="metadata"></video><button class="sound">Sound</button></div>
+        <div class="body"><h3>Nothing to wear</h3><span class="meta">Concept ad</span></div>
+        <p class="desc">A relatable problem resolved with a twirl-transition reveal. Visual storytelling and editing craft.</p>
+      </div>
+
+      <div class="ad">
+        <div class="vwrap"><span class="num">03</span><span class="cat">Food</span><video src="media/sweets.mp4" muted loop playsinline preload="metadata"></video><button class="sound">Sound</button></div>
+        <div class="body"><h3>Kuch meetha ho jaaye</h3><span class="meta">Concept ad</span></div>
+        <p class="desc">A warm family moment engineered for festive gifting — tone, emotion and brand-right mood.</p>
+      </div>
+
+      <div class="ad">
+        <div class="vwrap"><span class="num">04</span><span class="cat">Beauty</span><video src="media/lipgloss-new.mp4" muted loop playsinline preload="metadata"></video><button class="sound">Sound</button></div>
+        <div class="body"><h3>Strawberry shine</h3><span class="meta">Product ad</span></div>
+        <p class="desc">Glossy beauty ad with liquid-splash effects and hero product framing. VFX and product direction.</p>
+      </div>
+
+      <div class="ad">
+        <div class="vwrap"><span class="num">05</span><span class="cat">Skincare</span><video src="media/skincare.mp4" muted loop playsinline preload="metadata"></video><button class="sound">Sound</button></div>
+        <div class="body"><h3>Liquid gold</h3><span class="meta">Product film</span></div>
+        <p class="desc">Macro serum shots and glowing texture for premium 16:9 placements. High-end visual direction.</p>
+      </div>
+
+      <div class="ad">
+        <div class="vwrap"><span class="num">06</span><span class="cat">Chocolate</span><video src="media/chocolate-new.mp4" muted loop playsinline preload="metadata"></video><button class="sound">Sound</button></div>
+        <div class="body"><h3>Melt into winter</h3><span class="meta">Product ad</span></div>
+        <p class="desc">Appetite-driven ad with chocolate VFX and an Order Now end card. Full structure, hook to CTA.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="about orange">
+      <div class="glitter" data-glitter="about"></div>
+      <div class="scrim"></div>
+      <div class="about-grid">
+        <div>
+          <span class="label">About</span>
+          <h2 style="margin-top:14px;">AI is my camera. The <em>story</em> is still mine.</h2>
+          <p>I'm Sneha. I turn briefs into scroll-stopping brand ads, end to end. Six years of editing taught me pacing and emotion; a Computer Science &amp; Business background and time in digital advertising taught me what actually converts.</p>
+          <p>AI lets me move fast and go big without a full production crew. But the hook, the feeling, the human moment — that's the craft I've spent years on, and it's still mine.</p>
+        </div>
+        <div style="padding-top:38px;">
+          <span class="label" style="display:block;margin-bottom:16px;color:#ffe4c2;">Capabilities</span>
+          <div class="skills">
+            <span class="skill">Video editing</span><span class="skill">AI video generation</span><span class="skill">Scriptwriting</span><span class="skill">Creative direction</span><span class="skill">VFX &amp; motion</span><span class="skill">Product ads</span><span class="skill">UGC</span><span class="skill">Festive campaigns</span><span class="skill">9:16 · 1:1 · 16:9</span><span class="skill">Performance thinking</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head"><h2>Experience &amp; education</h2></div>
+    <div class="exp-list">
+      <div class="exp-row"><div class="yr">6+ Years</div><div><h3>Video Editing &amp; Content</h3><p>Editing video and producing content across formats — the foundation of everything I make.</p></div></div>
+      <div class="exp-row"><div class="yr">Industry</div><div><h3>Business Development — Digital Advertising</h3><p>Worked at a digital advertising company, learning what sells and how brands think about return.</p></div></div>
+      <div class="exp-row"><div class="yr">Degree</div><div><h3>B.Tech — CS &amp; Business Systems</h3><p>A technical and commercial foundation that makes adopting new AI tools second nature.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding:0 0 10px;">
+  <div class="contact orange">
+    <div class="glitter" data-glitter="contact"></div>
+    <div class="scrim"></div>
+    <div class="inner">
+      <span class="label">Let's work together</span>
+      <h2>Looking for someone who can<br>ship the <em>whole ad?</em></h2>
+      <p>I'd love to bring this to your team. Reach out and let's talk about what you're building.</p>
+      <div class="hero-cta">
+        <a href="mailto:snehajayb1@gmail.com?subject=Opportunity%20for%20Sneha" class="btn btn-primary">Email me</a>
+        <a href="https://www.linkedin.com/in/sneha-jayabhaye-253b27280/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+      </div>
+      <p class="mailnote">Or reach me directly at <strong>snehajayb1@gmail.com</strong></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-in">
+    <div class="brand">Sneha&nbsp;<em style="font-style:italic;color:var(--accent);">J</em></div>
+    <div class="foot-links">
+      <a href="mailto:snehajayb1@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/sneha-jayabhaye-253b27280/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="#work">Work</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Tap-for-sound on grid videos (one at a time)
+(function(){
+  var ads=document.querySelectorAll('#work .ad');
+  function muteAll(except){ads.forEach(function(a){var v=a.querySelector('video'),b=a.querySelector('.sound');if(v!==except){v.muted=true;v.controls=false;if(b)b.textContent='Sound';}});}
+  ads.forEach(function(a){
+    var v=a.querySelector('video'),b=a.querySelector('.sound');
+    function toggle(e){e.preventDefault();e.stopPropagation();if(v.muted){muteAll(v);v.muted=false;v.controls=true;v.play();if(b)b.textContent='Mute';}else{v.muted=true;v.controls=false;if(b)b.textContent='Sound';}}
+    b.addEventListener('click',toggle);
+    a.querySelector('.vwrap').addEventListener('click',function(e){if(e.target.closest('.sound'))return;toggle(e);});
+  });
+  // Play only the videos currently in view (avoids the browser's simultaneous-video limit that left some black)
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        var v=en.target;
+        if(en.isIntersecting){ if(v.paused){ v.play().catch(function(){}); } }
+        else { if(!v.paused && v.muted){ v.pause(); } }
+      });
+    },{threshold:0.35});
+    ads.forEach(function(a){io.observe(a.querySelector('video'));});
+  } else {
+    ads.forEach(function(a){a.querySelector('video').play().catch(function(){});});
+  }
+})();
+
+// Orange glitter shimmer — warm flecks that twinkle gently, kept subtle so text stays readable
+(function(){
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cols=['#FFE7A8','#FFCC66','#FFF3D6','#FFB04A','#FFDE8C'];
+  document.querySelectorAll('.glitter').forEach(function(host){
+    var canvas=document.createElement('canvas');host.appendChild(canvas);
+    var ctx=canvas.getContext('2d'),DPR=Math.min(window.devicePixelRatio||1,2),W,H,P=[],kind=host.getAttribute('data-glitter');
+    var peak=kind==='hero'?0.95:0.55;
+    function size(){var r=host.getBoundingClientRect();W=canvas.width=Math.max(1,r.width*DPR);H=canvas.height=Math.max(1,r.height*DPR);canvas.style.width=r.width+'px';canvas.style.height=r.height+'px';}
+    function make(){
+      P=[];var area=(W*H)/(DPR*DPR);var n=Math.min(260,Math.round(area/2600));
+      for(var i=0;i<n;i++){P.push({x:Math.random()*W,y:Math.random()*H,r:(0.6+Math.random()*1.7)*DPR,ph:Math.random()*6.28,sp:0.6+Math.random()*1.8,c:cols[(Math.random()*cols.length)|0],big:Math.random()<0.12});}
+    }
+    function draw(t){
+      ctx.clearRect(0,0,W,H);
+      ctx.globalCompositeOperation='lighter';
+      var ts=t*0.001;
+      for(var i=0;i<P.length;i++){var p=P[i];
+        var a=peak*(0.18+0.82*Math.pow(Math.abs(Math.sin(p.ph+ts*p.sp)),3));
+        var col=p.c, n=parseInt(col.slice(1),16), rgb=((n>>16)&255)+','+((n>>8)&255)+','+(n&255);
+        if(p.big){
+          var g=ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r*6);
+          g.addColorStop(0,'rgba('+rgb+','+a+')');g.addColorStop(0.5,'rgba('+rgb+','+(a*0.25)+')');g.addColorStop(1,'rgba('+rgb+',0)');
+          ctx.fillStyle=g;ctx.beginPath();ctx.arc(p.x,p.y,p.r*6,0,6.2832);ctx.fill();
+        }
+        ctx.fillStyle='rgba('+rgb+','+a+')';
+        ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.2832);ctx.fill();
+      }
+      ctx.globalCompositeOperation='source-over';
+    }
+    var raf;function loop(ts){draw(ts);raf=requestAnimationFrame(loop);}
+    function init(){size();make();if(reduce){draw(800);}else{cancelAnimationFrame(raf);raf=requestAnimationFrame(loop);}}
+    window.addEventListener('resize',function(){clearTimeout(host._t);host._t=setTimeout(init,200);});
+    init();
+  });
+})();
+</script>
+</body>
+</html>
