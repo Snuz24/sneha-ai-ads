@@ -2,7 +2,6 @@
 
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-import CreatorImage from "./CreatorImage";
 import { FOUNDER_NAME, FOUNDER_ROLE } from "@/lib/brand";
 
 const credentials = [
@@ -53,24 +52,16 @@ export default function About() {
             transition={{ duration: 0.7, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
             className="flex flex-col gap-6"
           >
-            {/* Portrait */}
+            {/* Name card */}
             <div
-              className="relative w-full max-w-[420px] mx-auto lg:mx-0 rounded-3xl overflow-hidden aspect-[4/5]"
-              style={{ boxShadow: "0 2px 8px rgba(28,28,46,0.06), 0 20px 60px rgba(124,111,224,0.12), 0 0 0 1px rgba(28,28,46,0.07)" }}
+              className="glass-warm rounded-2xl px-6 py-5 max-w-[420px] mx-auto lg:mx-0 w-full"
+              style={{ boxShadow: "0 2px 12px rgba(28,28,46,0.10)" }}
             >
-              <CreatorImage className="rounded-3xl" sizes="(max-width: 1024px) 90vw, 420px" />
-
-              {/* Name plate */}
-              <div
-                className="absolute bottom-5 left-5 right-5 glass-warm rounded-xl px-5 py-4"
-                style={{ boxShadow: "0 2px 12px rgba(28,28,46,0.10)" }}
-              >
-                <p className="text-[16px] font-bold text-text-primary tracking-tight">{FOUNDER_NAME}</p>
-                <p className="text-[13px] text-text-secondary mt-0.5">{FOUNDER_ROLE}</p>
-                <div className="flex items-center gap-1.5 mt-2">
-                  <div className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-                  <span className="text-[11.5px] font-medium text-text-secondary">Available for projects</span>
-                </div>
+              <p className="text-[18px] font-bold text-text-primary tracking-tight">{FOUNDER_NAME}</p>
+              <p className="text-[13.5px] text-text-secondary mt-0.5">{FOUNDER_ROLE}</p>
+              <div className="flex items-center gap-1.5 mt-2.5">
+                <div className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                <span className="text-[11.5px] font-medium text-text-secondary">Available for projects</span>
               </div>
             </div>
 
