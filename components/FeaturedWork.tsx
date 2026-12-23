@@ -112,7 +112,7 @@ function AdCard({ ad, index }: { ad: Ad; index: number }) {
       animate={inView ? { opacity: 1, y: 0 } : {}}
       transition={{ duration: 0.6, delay: index * 0.07, ease: [0.22, 1, 0.36, 1] }}
       style={{ perspective: 1100 }}
-      className={clsx(ad.wide && "sm:col-span-2 lg:col-span-3")}
+      className={clsx(ad.wide && "sm:col-span-2 lg:col-span-3 w-full max-w-xl mx-auto")}
     >
     <TiltCard
       className="group relative flex flex-col rounded-2xl overflow-hidden bg-card card-border shadow-card hover:shadow-card-hover transition-shadow duration-300 will-change-transform"
