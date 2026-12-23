@@ -17,6 +17,7 @@ type Ad = {
   duration: string;
   description: string;
   video: string;
+  wide?: boolean;       // render landscape 16:9, spanning the row
 };
 
 const ads: Ad[] = [
@@ -30,6 +31,7 @@ const ads: Ad[] = [
     duration: "0:15",
     description: "A cinematic Apple Watch spot — mountain-summit mood, a glowing heart-rate hero moment, and a crisp device reveal. Concept, direction and edit end to end.",
     video: "/media/applewatch.mp4",
+    wide: true,
   },
   {
     id: 1,
@@ -110,12 +112,13 @@ function AdCard({ ad, index }: { ad: Ad; index: number }) {
       animate={inView ? { opacity: 1, y: 0 } : {}}
       transition={{ duration: 0.6, delay: index * 0.07, ease: [0.22, 1, 0.36, 1] }}
       style={{ perspective: 1100 }}
+      className={clsx(ad.wide && "sm:col-span-2 lg:col-span-3")}
     >
     <TiltCard
       className="group relative flex flex-col rounded-2xl overflow-hidden bg-card card-border shadow-card hover:shadow-card-hover transition-shadow duration-300 will-change-transform"
     >
       {/* Video */}
-      <div className="relative aspect-[9/16] overflow-hidden bg-surface" style={{ transform: "translateZ(30px)" }}>
+      <div className={clsx("relative overflow-hidden bg-surface", ad.wide ? "aspect-[16/9]" : "aspect-[9/16]")} style={{ transform: "translateZ(30px)" }}>
         <video
           src={ad.video}
           controls

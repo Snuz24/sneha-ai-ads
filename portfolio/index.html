@@ -90,6 +90,8 @@
   .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 26px;}
   .ad{position:relative;}
   .ad .vwrap{position:relative;aspect-ratio:9/16;background:var(--surface);border-radius:var(--radius);overflow:hidden;cursor:pointer;}
+  .ad.wide{grid-column:1/-1;}
+  .ad.wide .vwrap{aspect-ratio:16/9;}
   .ad video{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1);}
   .ad:hover video{transform:scale(1.04);}
   .ad .num{position:absolute;top:12px;left:14px;z-index:2;font-family:"DM Sans",sans-serif;font-weight:600;font-size:14px;color:rgba(255,255,255,.92);font-variant-numeric:tabular-nums;}
@@ -207,7 +209,7 @@
     </div>
     <div class="work-grid">
 
-      <div class="ad">
+      <div class="ad wide">
         <div class="vwrap"><span class="num">01</span><span class="cat">Apple Watch</span><video src="media/applewatch.mp4" muted loop playsinline preload="metadata"></video><button class="sound">Sound</button></div>
         <div class="body"><h3>For your adventurous heart</h3><span class="meta">Product ad</span></div>
         <p class="desc">A cinematic Apple Watch spot — mountain-summit mood, a glowing heart-rate hero moment and a crisp device reveal. Concept, direction and edit.</p>
