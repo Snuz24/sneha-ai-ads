@@ -21,6 +21,17 @@ type Ad = {
 
 const ads: Ad[] = [
   {
+    id: 7,
+    title: "For your adventurous heart",
+    niche: "Apple Watch",
+    filter: "Tech",
+    kind: "Product ad",
+    brandLine: "Apple Watch · Product ad",
+    duration: "0:15",
+    description: "A cinematic Apple Watch spot — mountain-summit mood, a glowing heart-rate hero moment, and a crisp device reveal. Concept, direction and edit end to end.",
+    video: "/media/applewatch.mp4",
+  },
+  {
     id: 1,
     title: "Wait. I forgot.",
     niche: "Jewellery",
@@ -85,17 +96,6 @@ const ads: Ad[] = [
     duration: "0:13",
     description: "Hot cocoa and marshmallow splash, chocolate ribbons wrapping the bar, a cosy fireplace mood, and an Order Now end card.",
     video: "/media/chocolate-new.mp4",
-  },
-  {
-    id: 7,
-    title: "Hello Moto",
-    niche: "Tech",
-    filter: "Tech",
-    kind: "Product ad",
-    brandLine: "Smartphone brand · Product ad",
-    duration: "0:15",
-    description: "A sleek smartphone product film — adventurous mood, a hero device reveal, and crisp motion graphics. Concept, direction and edit end to end.",
-    video: "/media/motorola.mp4",
   },
 ];
 
