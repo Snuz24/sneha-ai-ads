@@ -5,7 +5,7 @@ import { motion, useInView } from "framer-motion";
 import clsx from "clsx";
 import TiltCard from "./TiltCard";
 
-const filters = ["All", "Jewellery", "Fashion", "Food", "Beauty"];
+const filters = ["All", "Jewellery", "Fashion", "Food", "Beauty", "Tech"];
 
 type Ad = {
   id: number;
@@ -85,6 +85,17 @@ const ads: Ad[] = [
     duration: "0:13",
     description: "Hot cocoa and marshmallow splash, chocolate ribbons wrapping the bar, a cosy fireplace mood, and an Order Now end card.",
     video: "/media/chocolate-new.mp4",
+  },
+  {
+    id: 7,
+    title: "Hello Moto",
+    niche: "Tech",
+    filter: "Tech",
+    kind: "Product ad",
+    brandLine: "Smartphone brand · Product ad",
+    duration: "0:15",
+    description: "A sleek smartphone product film — adventurous mood, a hero device reveal, and crisp motion graphics. Concept, direction and edit end to end.",
+    video: "/media/motorola.mp4",
   },
 ];
 
